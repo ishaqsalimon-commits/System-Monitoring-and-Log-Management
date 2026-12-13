@@ -37,6 +37,8 @@ du -sh /home
 - `df -h` displays filesystem disk usage in human-readable format.
 - `du -sh /home` displays the total size of the `/home` directory.
 
+![Screenshot-1](Screenshot-1.png)
+
 ### 3. Set Up Log Rotation
 
 Configure log rotation for a custom log file, such as `/var/log/myapp.log`.
